@@ -1,3 +1,6 @@
+## v2.1.0
+- Remove redirect and dependency on cloudflare worker
+
 ## v2.0.3
 - Updated Syrian flag
 - Minor bug fixes and design tweaks

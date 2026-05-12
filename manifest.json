@@ -1,7 +1,7 @@
 {
-    "name": "Flagmoji",
+    "name": "Flagmoji (no redirect)",
     "description": "Displays flag emojis",
-    "version": "2.0.3",
+    "version": "2.1.0",
     "manifest_version": 3,
     "permissions": [
         "storage"

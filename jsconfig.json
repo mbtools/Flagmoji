@@ -1,6 +1,7 @@
 {
     "compilerOptions": {
         "baseUrl": ".", // Base path for your project
+        "ignoreDeprecations": "6.0", // Ignore deprecation warnings
         "target": "ES2023",
         "paths": {
             "chrome": [

@@ -9,6 +9,29 @@
         excluded_tags: settings.excluded_tags.default,
     });
 
+    function getFlagUrl(flagCode) {
+		const codeMaps = {
+			ac: 'sh',
+			cp: 'fr',
+			dg: 'io',
+			ta: 'sh',
+			ea: 'es',
+			gbeng: 'gb-eng',
+			gbsct: 'gb-sct',
+			gbwls: 'gb-wls',
+		};
+		
+		flagCode = codeMaps[flagCode] || flagCode;
+
+		const srcMaps = {
+			ic: 'https://upload.wikimedia.org/wikipedia/commons/8/8c/Flag_of_the_Canary_Islands_%28simple%29.svg',
+			sy: 'https://upload.wikimedia.org/wikipedia/commons/5/54/Flag_of_Syria_%282025-%29.svg',
+			trans: 'https://upload.wikimedia.org/wikipedia/commons/b/b0/Transgender_Pride_flag.svg',
+		};
+
+		return srcMaps[flagCode] || `https://flagcdn.com/${flagCode}.svg`;
+	}
+
     /**
      * @param {Node} node
      */
@@ -67,13 +90,12 @@
                     const span = document.createElement('span');
                     span.className = 'flagmoji';
                     const img = document.createElement('img');
-                    // TODO: make a build step and set this as a env
-                    img.src = `https://flagmoji.lecaominhhn.workers.dev/${flagCode}`;
+                    img.src = getFlagUrl(flagCode);
                     img.alt = emoji;
-                    img.addEventListener('copy', (e) => {
-                        e.preventDefault();
-                        e.clipboardData.setData('text/plain', emoji);
-                    });
+                    // img.addEventListener('copy', (e) => {
+                    //     e.preventDefault();
+                    //     e.clipboardData.setData('text/plain', emoji);
+                    // });
                     span.appendChild(img);
                     frag.appendChild(span);
                 }

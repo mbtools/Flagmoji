@@ -4,6 +4,10 @@ Flag emojis aren't supported on Windows, so I created this extension to replace 
 Download the extension for Chromium browsers [here](https://chrome.google.com/webstore/detail/flagmoji/bnnhpohpnamnjhajbkgpmblleljodlhd)
 
 ## Changelog
+
+### v2.1.0
+- Remove redirect and dependency on cloudflare worker
+
 ### v2.0.2
 - Fixed issue with Linkedin
 
